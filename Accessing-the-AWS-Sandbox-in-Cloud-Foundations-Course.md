@@ -15,3 +15,13 @@ I'm starting off by launching a simple amazon linux instance
 ![image](https://github.com/user-attachments/assets/1b02b202-5c3c-4b3a-9b8c-16299bcd6002)
 ![{8DF5704E-A119-4BE8-9F3D-698E385447EE}](https://github.com/user-attachments/assets/a7a43cc7-c138-44d0-a028-df373d60ad55)
 
+## SSHing into the instance from a different device
+- Different users need to be able to access instances, but they shouldn't go through the management console to do it. They would SSH into it.
+1. Download the .pem key file from the lab environment
+2. Open powershell on my main device 
+`ssh -i <filename>.pem ec2-user@<public-ip-address>`
+
+![{2448AD24-05F6-4CEA-83E7-F11E68D0FF5C}](https://github.com/user-attachments/assets/bbea5831-894b-4335-8798-a2dbdf32e4ef)
+
+
+
