@@ -8,3 +8,15 @@
 ![image](https://github.com/user-attachments/assets/bf3e1b56-4602-481b-8006-9d0d2ca81a8f)
 
 **CLI access to amazon linux via AWS from my local pc**
+
+To terminate:
+
+In the navigation pane, choose Instances. In the list of instances, select the instance.
+
+Choose Actions, Manage Instance State, Terminate.
+
+Choose Yes, Terminate when prompted for confirmation.
+
+![{A8016906-18C1-4994-9CBA-ABBBD343102A}](https://github.com/user-attachments/assets/a030a8ad-cab9-4279-bf31-9e7a8701b612)
+![image](https://github.com/user-attachments/assets/560c92ee-6d06-45da-8b45-0297d8ead27c)
+
