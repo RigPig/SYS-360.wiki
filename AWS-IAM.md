@@ -13,6 +13,10 @@
 ![image](https://github.com/user-attachments/assets/e91b703a-8ba3-4e8d-a73d-8f6fb69a619d)
 
 - **Effect** says whether to Allow or Deny the permissions.
+
 -**Action** specifies the API calls that can be made against an AWS Service (eg cloudwatch:ListMetrics).
+
 -**Resource** defines the scope of entities covered by the policy rule (eg a specific Amazon S3 bucket or Amazon EC2 instance, or * which means any resource).
 
+- The **EC2-Admin** group has an **inline policy**, a policy that can be assigned to one user or group.
+![image](https://github.com/user-attachments/assets/33349c2c-8670-44e5-84a0-68b42e203fa1)
