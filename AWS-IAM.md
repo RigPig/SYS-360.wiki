@@ -30,3 +30,13 @@
 - but has no access to EC2
 
 ![image](https://github.com/user-attachments/assets/8d2da9c2-20bf-490f-9b18-4214e6f7bd09)
+
+- `user3`, an EC2 admin, can manage EC2 resources
+
+![image](https://github.com/user-attachments/assets/bcd575b0-2615-4ce7-b0de-bb39fc20299c)
+
+- `user2`, an EC2 support, can not manage EC2 resources. In this screenshot, they are unable to turn on an instance.
+
+![image](https://github.com/user-attachments/assets/b8997888-d2a8-4b4a-98ea-dd90dfdbbb74)
+
+
