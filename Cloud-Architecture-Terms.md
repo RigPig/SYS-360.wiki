@@ -3,6 +3,8 @@ Cloud Provider:
 The entity that offers, maintains, and manages cloud services and IT resources.
 Cloud Consumer:
 
+***
+
 An individual or organization that uses cloud services provided by a cloud provider.
 Cloud Service Owner:
 
