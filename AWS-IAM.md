@@ -20,3 +20,13 @@
 
 - The **EC2-Admin** group has an **inline policy**, a policy that can be assigned to one user or group.
 ![image](https://github.com/user-attachments/assets/33349c2c-8670-44e5-84a0-68b42e203fa1)
+
+## Example of the access control of IAM
+
+- `user1` who is apart of the `S3-Support` group, can read from the S3 dashboard:
+
+![image](https://github.com/user-attachments/assets/c737e81b-8f8f-4e31-a495-aa519faa8ae5)
+
+- but has no access to EC2
+
+![image](https://github.com/user-attachments/assets/8d2da9c2-20bf-490f-9b18-4214e6f7bd09)
