@@ -32,6 +32,11 @@ We can SSH into our newly created instance
 - Make sure you have access to the key file from configuration
 - Make sure you know the user
 
+We can exit SSH and shutdown via the command line
+
+![image](https://github.com/user-attachments/assets/92c0a5b0-d399-4e63-b6f9-4ce304aa1a4b)
+
+
 ## Problems
 
 - I created my first instance via the CLI of an ubuntu instance. I was unable to ssh because I didn't have the .pem file anymore so I created a new key pair and launched a new instance of amazon linux.
