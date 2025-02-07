@@ -21,3 +21,19 @@
 ![image](https://github.com/user-attachments/assets/ed6f78f6-e09e-4799-a40a-732deb3c40f5)
 
 ![image](https://github.com/user-attachments/assets/92ebeafa-4afe-4fc8-b93f-afdefea9611e)
+
+## SSH
+
+We can SSH into our newly created instance
+
+![image](https://github.com/user-attachments/assets/0958cf8b-8650-4195-84b8-88a44a77fc7b)
+
+- Make sure the security group allows for SSH
+- Make sure you have access to the key file from configuration
+- Make sure you know the user
+
+## Problems
+
+- I created my first instance via the CLI of an ubuntu instance. I was unable to ssh because I didn't have the .pem file anymore so I created a new key pair and launched a new instance of amazon linux.
+
+
