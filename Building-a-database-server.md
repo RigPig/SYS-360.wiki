@@ -34,3 +34,15 @@
 
 ![image](https://github.com/user-attachments/assets/d8ff6cca-d530-4dc4-b0ff-1f1c7e8b4781)
 
+# Interact with Your Database
+
+- IP given to me by the AWS Lab
+
+![image](https://github.com/user-attachments/assets/0ac6951e-3ee5-4883-adca-084a9f4942e3)
+
+- Configure endpoint from when I created the DB
+
+![image](https://github.com/user-attachments/assets/079c66c0-2b2f-494b-b454-d5742a4dc33e)
+
+- The DB is tied to a webserver given to me by the lab. 
+
