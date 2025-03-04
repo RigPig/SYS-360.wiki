@@ -1,6 +1,4 @@
-
 ![image](https://github.com/user-attachments/assets/087801df-65ab-459c-b3ff-7b7ec707645a)
-
 
 # Creating a Security Group for the RDS DB Instance
 
